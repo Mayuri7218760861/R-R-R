@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title> Bird Gallery</title>
+<style>
+    .gallery {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+body{
+    font-family:Arial;
+    text-align:center;
+    background-color: aquamarine;
+}
+h1{
+    margin:20px;
+}
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: center;
+    gap:15px;
+}
+.gallery img{
+    width:300px;
+    height:300px;
+    object-fit:cover;
+    border-radius:10px;
+}
+.gallery > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gallery {
+    max-width: 800px;
+    margin: auto;
+}
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: rgb(189, 215, 206);
+    text-align: center;
+}
+.title {
+    text-align: center;
+    padding: 20px;
+    color: #2e4d3d;
+}
+.gallery {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    grid-template-columns: repeat(3,1fr));
+    gap:20px;
+    padding-bottom: 40px;
+}
+.card {
+    width:100%;
+    height: 300%;
+    border-radius: 80px;
+    background: white;
+    border-radius: 80px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.card h3 {
+    text-align: center;
+    padding: 100px;
+}
+</style>
+</head>
+<body>
+    <h1 class="="title">Explore All About Birds Species</h1>
+
+    <div class="gallery">
+        <div class="card">
+    <img src="https://www.hethaagsegroen.nl/media/sectionimages/3e683cfb-ad36-4c57-9b15-24088ffb06c8/0642bd39-c27b-4ef1-9d9a-197d7bf8f26e/Huismus%20(Pixabay).jpeg"Bird 1"><br><br>
+    <h2>Sparrow</h2>
+    </div>
+
+    <div class="card">
+    <img src="https://blogger.googleusercontent.com/img/a/AVvXsEjjM-YYfVncvHSbwoWAEpgqWnIuCdXpc_nOnUf8-_rEqA6sQU5V7324-_17XiBJiPKqA-cv5LrwEt1MY2rYtCBl2vihr78WjnYsVhQuGTUTzIyXM5YdouViSY2fRxs0rhrN_0ujE8p6Wex8YdgV83DpUDwI2nzdnSjYTmK3urvTNrZuH-qb5MQFkyj3Wg=w640-h426"Bird 2"><br><br>
+    <h2>Sarus Crane</h2>
+    </div>
+
+    <div class="card">
+    <img src="https://t3.ftcdn.net/jpg/03/47/06/00/360_F_347060002_igAONSHBTAHObbwo1LqOQZrcXTJAK0St.jpg"alt="Bird 3"><br><br>
+    <h2>Kingfisher</h2>
+    </div>
+
+     <div class="card">
+    <img src="https://images.unsplash.com/photo-1589216785379-3543833a4961?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Z3JlZW4lMjBwYXJyb3R8ZW58MHx8MHx8fDA%3D"alt=Bird 4"><br><br>
+    <h2>Parrot</h2>
+    </div>
+
+    <div class="card">
+    <img src="https://cdn.pixabay.com/photo/2024/11/29/09/38/mute-swan-9232607_640.jpg"alt=Bird 5"><br><br>
+    <h2>Swan</h2>
+    </div>
+
+    <div class="card">
+    <img src="https://media.istockphoto.com/id/1416625262/photo/little-girl-running-towards-a-flock-of-pigeons-in-the-park.jpg?s=612x612&w=0&k=20&c=p0FGg-yo1RC6RsnJn1ixqJuSr_LqZogOVbldQsebIyM="alt=Bird 6"><br><br>
+    <h2>Flock of Birds</h2>
+    </div>
+
+    <div class="card">
+    <img src="https://images.stockcake.com/public/9/5/2/9521c5a2-78dc-4aa0-9b2d-111863c57be3_large/birds-at-sunrise-stockcake.jpg"alt=Bird 7"><br> <br>
+    <h2>Warm Nest Moments</h2>
+    </div>
+
+    <div class="card">
+    <img src="https://www.shutterstock.com/shutterstock/videos/3612609819/thumb/1.jpg?ip=x480"alt=Bird 8"><br><br>
+    <h2>seagull</h2>
+</div>
+ <div class="card">
+    <img src="https://t3.ftcdn.net/jpg/01/99/13/46/360_F_199134657_SdvpCwTJa9z4EXN7xH8izN3UxNSZQNMj.jpg"alt=Bird 9"> <br> <br>
+    <h2>Flamingo</h2>
+</div>
+
+<div class="card">
+    <img src="https://t3.ftcdn.net/jpg/14/81/89/08/360_F_1481890885_C5hFEIfgmqopWbg9ucTsjVqjIL6au7Nf.jpg" alt=Bird 10"><br> <br>
+    <h2>Eagle</h2>
+    </div>
+
+    <div class="card">
+    <img src="https://images.stockcake.com/public/9/d/d/9dd1c3b6-d1ee-48a9-be91-f4dc03ba8f36_large/peacock-in-bloom-stockcake.jpg" alt=Bird 11"><br> <br>
+    <h2>Peacock</h2>
+</div>
+
+<div class="card">
+    <img src="https://larslundmark.se/wp-content/uploads/2023/05/gravand_230422_AM_4912.jpg" alt=Bird 11"><br> <br>
+    <h2>Shelduck</h2>
+</div>
+    </body>
+</html>
